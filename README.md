@@ -1,2 +1,14 @@
-# AI-Internship-Landing-Page
-Responsive AI Internship Program Landing Page built using HTML, CSS, and JavaScript, featuring a modern design, smooth navigation, and mobile-friendly layout.
+# AI Internship Program Landing Page
+
+A responsive landing page designed for promoting AI internship programs.
+
+## Features
+- Modern UI Design
+- Responsive Layout
+- Smooth Navigation
+- Mobile Friendly
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
